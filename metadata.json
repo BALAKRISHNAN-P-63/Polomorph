@@ -1,0 +1,6 @@
+{
+  "name": "EverFrame Studio",
+  "description": "Premium custom Polaroid printing and personalization. Turning your digital photos into timeless vintage Polaroid keepsakes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

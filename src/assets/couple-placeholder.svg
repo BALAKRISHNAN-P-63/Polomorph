@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 500" role="img" aria-label="Virat and Anushka cute couple illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffebe9" />
+      <stop offset="100%" stop-color="#ffd9e5" />
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3a1c71" />
+      <stop offset="100%" stop-color="#d35d6e" />
+    </linearGradient>
+  </defs>
+  <rect width="700" height="500" rx="40" fill="url(#bg)" />
+  <circle cx="200" cy="260" r="120" fill="#fff" opacity="0.75" />
+  <circle cx="420" cy="260" r="120" fill="#fff" opacity="0.75" />
+  <path d="M150 245c24-60 71-80 116-76 42 4 86 42 110 82" fill="none" stroke="#fff" stroke-width="18" stroke-linecap="round" />
+  <circle cx="225" cy="205" r="35" fill="#fff" />
+  <circle cx="385" cy="205" r="35" fill="#fff" />
+  <path d="M205 215c8 12 26 12 34 0" stroke="#2f2f2f" stroke-width="6" stroke-linecap="round" />
+  <path d="M365 215c8 12 26 12 34 0" stroke="#2f2f2f" stroke-width="6" stroke-linecap="round" />
+  <path d="M228 233c12 18 36 18 48 0" stroke="#2f2f2f" stroke-width="6" stroke-linecap="round" />
+  <path d="M388 233c12 18 36 18 48 0" stroke="#2f2f2f" stroke-width="6" stroke-linecap="round" />
+  <path d="M172 167c36-36 88-40 124-18" fill="none" stroke="url(#hair)" stroke-width="34" stroke-linecap="round" />
+  <path d="M450 159c-34-40-94-46-134-20" fill="none" stroke="url(#hair)" stroke-width="34" stroke-linecap="round" />
+  <circle cx="340" cy="135" r="18" fill="#fce2e5" />
+  <circle cx="248" cy="145" r="18" fill="#fce2e5" />
+  <path d="M265 240c16 24 44 24 60 0" stroke="#c64d69" stroke-width="10" stroke-linecap="round" fill="none" />
+  <path d="M335 250c18 22 46 22 62 0" stroke="#c64d69" stroke-width="10" stroke-linecap="round" fill="none" />
+  <path d="M320 118c18-18 54-34 90-24" stroke="#f8a9c0" stroke-width="12" stroke-linecap="round" fill="none" opacity="0.9" />
+  <path d="M192 118c-18-18-54-34-90-24" stroke="#f8a9c0" stroke-width="12" stroke-linecap="round" fill="none" opacity="0.9" />
+  <text x="350" y="420" text-anchor="middle" fill="#7f2b52" font-family="Inter, Arial, sans-serif" font-size="46" font-weight="800">Virat & Anushka</text>
+  <g fill="#fff" opacity="0.9">
+    <path d="M520 80c18-18 52-18 70 0s18 52 0 70-52 18-70 0-18-52 0-70z" />
+    <path d="M520 110c10-10 28-10 38 0s10 28 0 38-28 10-38 0-10-28 0-38z" fill="#ff8fb3" />
+  </g>
+</svg>
